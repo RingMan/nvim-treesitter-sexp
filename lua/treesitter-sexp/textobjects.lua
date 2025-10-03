@@ -1,4 +1,4 @@
-local ts_utils = require "nvim-treesitter.ts_utils"
+local ts_utils = require "treesitter-sexp.ts_utils"
 local utils = require "treesitter-sexp.utils"
 
 ---@type table<string, TSSexp.Textobject>
